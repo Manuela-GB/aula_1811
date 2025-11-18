@@ -1,0 +1,12 @@
+import random
+
+charset = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+qtdchar = int(input('Digite a quantidade de caracteres que deseja utilizar na senha \n'))
+
+password = ""
+
+for i in range(qtdchar):
+    char = random.choice(charset)
+    password += char 
+
+print(password)
